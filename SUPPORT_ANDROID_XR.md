@@ -1,20 +1,26 @@
-# FlowVision Support — Android XR
+# FlowVision Support — Android
 
-FlowVision is a one-stroke line puzzle game for Android XR devices, published by Meshy on Google Play.
+FlowVision is a one-stroke line puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
+
+## Supported devices
+
+Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 ## Playing
 
-FlowVision opens as a window in your space. Look at a dot (or point with your hand or a controller), pinch, and drag along the lines.
+On a phone or tablet, FlowVision fills the screen and turns with it, in portrait or landscape. Put your finger on a dot and drag along the lines. Swipe in from the edge of the screen only to show the system bars.
+
+On a headset, FlowVision opens as a window in your space. Look at a dot (or point with your hand or a controller), pinch, and drag along the lines.
 
 - **The goal:** trace every grey line of the figure in one unbroken stroke, each line exactly once.
-- **Draw:** pinch on a dot and drag along a grey line to the next dot. Your line always continues from the last dot it reached. Release your pinch and pick up again from that same dot.
+- **Draw:** drag from a dot along a grey line to the next dot (on a headset, pinch on the dot and drag). Your line always continues from the last dot it reached: lift your finger (or release your pinch) and pick up again from that same dot.
 - **One-way lines:** a line with arrows can only be traced in the arrows' direction.
 - **Dead ends:** if no untraced line leaves the dot you reached, the board resets so you can try another path.
 - **Undo** takes back your last line; **Reset** clears every line of the level. There is no timer and no move limit.
 - **Stars and score:** every solved level earns three stars and 10 points the first time.
 - **Stuck?** The lightbulb plays the level's solution, then leaves the order numbered on the dots so you can trace it yourself. It uses one solution credit the first time for a level; after that it's free for that level.
-- **Back** closes a window, then leaves the level.
+- **Back** (on a phone, the back gesture) closes a window, then leaves the level.
 
 ## Worlds
 
@@ -37,7 +43,7 @@ FlowVision opens as a window in your space. Look at a dot (or point with your ha
 
 ## Privacy
 
-See the [FlowVision privacy policy for Android XR](PRIVACY_POLICY_ANDROID_XR.md).
+See the [FlowVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
 
 ---
 
