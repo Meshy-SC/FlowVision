@@ -1,6 +1,6 @@
 # Privacy Policy for FlowVision
 
-**Last Updated:** March 19, 2026
+**Last Updated:** December 18, 2026
 
 ## Overview
 
@@ -8,14 +8,13 @@ FlowVision ("the App") is a one-stroke puzzle game developed by Meshy. We are co
 
 ## Data Collection
 
-FlowVision does **not** collect, store, or transmit any user data to our servers. We have no servers, no databases, and no access to your information.
+FlowVision has no servers and no databases of its own. The App uses Apple services that process some of your data for you:
 
-### We Do NOT Collect
-- Personal identification information
-- Location data
-- Usage analytics or tracking
-- Advertising identifiers
-- Any data whatsoever
+- **Game Center leaderboards** (optional): when you are signed in to Game Center, the App sends your scores (your total score and each world's score) to Apple's Game Center, together with your Game Center player identity. Apple shows your Game Center name and score to other players on the leaderboards, and to your Game Center friends. You can play without Game Center.
+- **In-app purchases**: purchases and restores go through Apple's App Store. We never see your payment details.
+- **iCloud sync** (optional): your progress syncs through your own private iCloud account.
+
+We do not collect location data, usage analytics, advertising identifiers or tracking data.
 
 ## Data Storage
 
@@ -23,13 +22,19 @@ All your data remains entirely under your control:
 1. **Locally** on your device
 2. **In your private iCloud account** (if iCloud is enabled)
 
-Game progress — including level completions, star ratings, and settings — is stored using Apple's on-device storage (UserDefaults). If iCloud is enabled, this data syncs privately through your own iCloud account.
+Game progress — including level completions, each level's best star rating, and settings — is stored using Apple's on-device storage (UserDefaults). If iCloud is enabled, this data syncs privately through your own iCloud account.
 
 We have **zero access** to your data. Apple's iCloud infrastructure ensures your data remains private and encrypted.
 
 ## Third-Party Services
 
 FlowVision does **not** integrate any third-party SDKs, analytics, advertising frameworks, or tracking services. The App uses only Apple first-party frameworks.
+
+### Game Center
+Leaderboards use Apple's Game Center. Your Game Center name, scores and rank are handled by Apple under its privacy policy; you can sign out of Game Center, hide your profile or manage friends in Settings → Game Center.
+
+### In-App Purchases
+Purchases are processed by Apple's App Store. The App only learns which products you own.
 
 ### iCloud
 If enabled, your data syncs via Apple's iCloud. Apple's privacy policy applies: [apple.com/privacy](https://www.apple.com/privacy/)
@@ -38,7 +43,7 @@ If enabled, your data syncs via Apple's iCloud. Apple's privacy policy applies: 
 
 We do **not**:
 - Sell your data
-- Share your data with third parties
+- Share your data with third parties (your leaderboard scores go only to Apple's Game Center, which shows them to other players)
 - Use your data for advertising
 - Track your behavior
 
@@ -52,13 +57,14 @@ In accordance with Apple's privacy requirements, the App declares usage of the f
 
 ## Children's Privacy
 
-FlowVision does not collect personal information from anyone, including children under 13. It is suitable for all ages and complies with COPPA and similar regulations worldwide.
+FlowVision does not collect personal information from anyone, including children under 13. Game Center leaderboards follow Apple's own rules for children's accounts. It is suitable for all ages and complies with COPPA and similar regulations worldwide.
 
 ## Your Rights
 
-Since we do not collect any personal data, there is no personal information to access, correct, or delete. You can:
+We hold no personal data on servers of our own. You can:
 - **Delete your data** by removing the app (local data) and disabling iCloud sync
 - **Disable sync** by turning off iCloud for the app in Settings
+- **Remove your scores from the leaderboards** with Settings → Game Center (sign out or hide your profile), or ask us by email
 
 ## Changes to This Policy
 
